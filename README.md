@@ -23,7 +23,7 @@ Ingeniería de Software (Especialidad 121)
 
 <!-- ![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muteshadow&layout=compact&langs_count=6&theme=tokyonight) -->
 <!-- ![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muteshadow&layout=compact&langs_count=6&theme=transparent) -->
-![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muteshadow&layout=compact&langs_count=6&theme=tokyonight&bg_color=00000000)
+![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muteshadow&layout=compact&langs_count=6&theme=tokyonight&bg_color=00000000&hide=jupyter%20notebook)
 
 ## 📂 Mis trabajos
 <table align="left">
